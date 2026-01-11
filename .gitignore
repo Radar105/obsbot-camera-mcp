@@ -1,0 +1,9 @@
+node_modules/
+*.log
+.env
+*.jpg
+*.png
+/captures/
+__pycache__/
+*.pyc
+.DS_Store
